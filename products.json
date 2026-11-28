@@ -1,0 +1,47 @@
+[
+ {
+  "id": "sachet",
+  "visible": true,
+  "price": 300,
+  "sym": "pouch",
+  "image": "",
+  "name": {
+   "fr": "Sachet zip 50 g",
+   "ar": "كيس بسحّاب 50 غ"
+  },
+  "desc": {
+   "fr": "Sachet refermable avec fenêtre transparente. Léger et facile à ranger.",
+   "ar": "كيس قابل للإغلاق بنافذة شفافة. خفيف وسهل التخزين."
+  }
+ },
+ {
+  "id": "pot",
+  "visible": true,
+  "price": 350,
+  "sym": "jar",
+  "image": "",
+  "name": {
+   "fr": "Pot transparent 50 g",
+   "ar": "علبة شفافة 50 غ"
+  },
+  "desc": {
+   "fr": "Pot large en PET transparent, couvercle à vis. Il se pose directement sur la table.",
+   "ar": "علبة واسعة شفافة بغطاء لولبي. تُوضع مباشرة على المائدة."
+  }
+ },
+ {
+  "id": "tube",
+  "visible": true,
+  "price": 350,
+  "sym": "tube",
+  "image": "",
+  "name": {
+   "fr": "Tube 50 g",
+   "ar": "أنبوب 50 غ"
+  },
+  "desc": {
+   "fr": "Tube haut et transparent, bouchon noir. Pratique pour la cuisine de tous les jours.",
+   "ar": "أنبوب طويل شفاف بغطاء أسود. عملي لمطبخ كل يوم."
+  }
+ }
+]
